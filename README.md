@@ -71,7 +71,7 @@ Add to `.cursor/mcp.json`:
 | `context-capture clear --force` | Clear all knowledge |
 
 ## MCP Tools
-### Similar to OG byterover MCP tool which I have used in many of my projects😊.
+### Similar to OG byterover MCP tool which I have used in many of my personel projects😊.
 
 ### byterover-store-knowledge
 

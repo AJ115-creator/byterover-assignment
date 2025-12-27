@@ -1,0 +1,16 @@
+# Auto detect and normalize line endings
+* text=auto
+
+# Force LF for these files
+*.ts text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.jsonl text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Preserve binary files
+*.png binary
+*.jpg binary
+*.gif binary

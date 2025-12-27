@@ -1,0 +1,52 @@
+{
+  "name": "context-capture-agent",
+  "version": "1.0.0",
+  "description": "Context Capture Agent with CLI for coding assistants via MCP",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "context-capture": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "serve": "tsx src/index.ts serve",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "mcp",
+    "context",
+    "ai",
+    "coding-assistant",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^0.7.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "commander": "^12.1.0",
+    "dotenv": "^17.2.3",
+    "zod": "^3.23.8",
+    "zod-to-json-schema": "^3.23.5"
+  },
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.54.0",
+    "@types/node": "^22.10.2",
+    "@vitest/coverage-v8": "^4.0.16",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.0.16"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.54.0"
+  }
+}
